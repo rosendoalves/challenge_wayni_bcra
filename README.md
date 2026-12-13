@@ -43,7 +43,7 @@ El el mismo podemos ver las API's para:
 Para levantar el proyecto localmente previamente se debe tener instalado:
 * Git
 * Node versión > 18
-* Tener el archivo `.env` en la raíz del proyecto, el mismo debe ser provisto de manera privada y sino se puede probar en la siguiente url: ```https://wayni-bcra.onrender.com```
+* Copiar `.env.example` como `.env` en la raíz del proyecto y completar los valores (las credenciales reales se proveen de manera privada). Si no, se puede probar en la siguiente url: ```https://wayni-bcra.onrender.com```
 
 *¡TENER EN CUENTA!* que el servidor onrender puede tardar en contestar debido a que entra estado de hibernación, por ende se debe intentar el ingreso y esperar unos minutos, debería funcionar luego de la primera petición.
 
